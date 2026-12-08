@@ -48,7 +48,7 @@ export default function Index() {
               <a className="font-semibold underline" href="https://gotobeat.com/tech/selling-tickets-to-agents/">
                 Agent checkout at Gotobeat
               </a>
-              <p>How we built agent-facing ticketing and caught a production failure with a deployed smoke test.</p>
+              <p>How we built agent-facing ticketing and diagnosed a production failure and added a deployed smoke test.</p>
             </li>
             <li>
               <a className="font-semibold underline" href="https://gotobeat.com/tech/how-we-predict-venue-capacity/">
