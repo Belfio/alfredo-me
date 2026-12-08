@@ -41,26 +41,26 @@ export default function Index() {
         <About />
         <section aria-labelledby="selected-work" className="my-8">
           <h2 id="selected-work" className="mb-4 text-2xl font-bold">
-            Selected engineering work
+            Engineering notes from Gotobeat
           </h2>
           <ul className="space-y-4">
             <li>
               <a className="font-semibold underline" href="https://gotobeat.com/tech/selling-tickets-to-agents/">
-                Agent checkout at Gotobeat
+                Why agent checkout produced zero orders
               </a>
-              <p>How we built agent-facing ticketing and diagnosed a production failure and added a deployed smoke test.</p>
+              <p>Our unit tests passed while checkout failed in production. Here’s what we missed and how we test it now.</p>
             </li>
             <li>
               <a className="font-semibold underline" href="https://gotobeat.com/tech/how-we-predict-venue-capacity/">
-                Venue-capacity forecasting
+                How we predict what a room will hold
               </a>
-              <p>How we use Python, XGBoost and human review to reduce costly over-predictions.</p>
+              <p>We tested the model on 72 artists and built in a way to send uncertain forecasts to a person.</p>
             </li>
             <li>
               <a className="font-semibold underline" href="https://gotobeat.com/tech/how-we-design-a-feature/">
-                Designing software with AI-assisted review
+                How we design a feature before we build it
               </a>
-              <p>How we review product and system design before implementation.</p>
+              <p>We review the product and system design before an agent writes code.</p>
             </li>
           </ul>
         </section>
