@@ -16,17 +16,17 @@ export async function loader() {
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Alfredo Belfio | Software Engineer" },
-    { name: "description", content: "Personal website of Alfredo Belfio - Software Engineer, projects, and blog posts about technology and engineering." },
+    { title: "Alfredo Belfiori | Applied AI & Software Engineering" },
+    { name: "description", content: "Alfredo Belfiori, CTO at Gotobeat. Selected work in applied AI, production software and enterprise integrations." },
     // Open Graph
-    { property: "og:title", content: "Alfredo Belfio | Software Engineer" },
-    { property: "og:description", content: "Personal website of Alfredo Belfio - Software Engineer, projects, and blog posts about technology and engineering." },
+    { property: "og:title", content: "Alfredo Belfiori | Applied AI & Software Engineering" },
+    { property: "og:description", content: "Alfredo Belfiori, CTO at Gotobeat. Selected work in applied AI, production software and enterprise integrations." },
     { property: "og:type", content: "website" },
     { property: "og:url", content: BASE_URL },
     // Twitter Card
     { name: "twitter:card", content: "summary" },
-    { name: "twitter:title", content: "Alfredo Belfio | Software Engineer" },
-    { name: "twitter:description", content: "Personal website of Alfredo Belfio - Software Engineer, projects, and blog posts." },
+    { name: "twitter:title", content: "Alfredo Belfiori | Applied AI & Software Engineering" },
+    { name: "twitter:description", content: "Alfredo Belfiori, CTO at Gotobeat. Selected work in applied AI, production software and enterprise integrations." },
     // Canonical
     { tagName: "link", rel: "canonical", href: BASE_URL },
   ];
@@ -39,6 +39,31 @@ export default function Index() {
       <Header className="mt-8" />
       <div className="m-auto w-[95%] sm:max-w-[1024px] py-8 px-4">
         <About />
+        <section aria-labelledby="selected-work" className="my-8">
+          <h2 id="selected-work" className="mb-4 text-2xl font-bold">
+            Selected engineering work
+          </h2>
+          <ul className="space-y-4">
+            <li>
+              <a className="font-semibold underline" href="https://gotobeat.com/tech/selling-tickets-to-agents/">
+                Agent checkout at Gotobeat
+              </a>
+              <p>How we built agent-facing ticketing and caught a production failure with a deployed smoke test.</p>
+            </li>
+            <li>
+              <a className="font-semibold underline" href="https://gotobeat.com/tech/how-we-predict-venue-capacity/">
+                Venue-capacity forecasting
+              </a>
+              <p>How we use Python, XGBoost and human review to reduce costly over-predictions.</p>
+            </li>
+            <li>
+              <a className="font-semibold underline" href="https://gotobeat.com/tech/how-we-design-a-feature/">
+                Designing software with AI-assisted review
+              </a>
+              <p>How we review product and system design before implementation.</p>
+            </li>
+          </ul>
+        </section>
         <Blogs blogs={blogs} />
         <Projects projects={projects} />
         <Contact />
