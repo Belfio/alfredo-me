@@ -41,9 +41,30 @@ export default function Index() {
         <About />
         <section aria-labelledby="selected-work" className="my-8">
           <h2 id="selected-work" className="mb-4 text-2xl font-bold">
-            Engineering notes from Gotobeat
+            Selected engineering work
           </h2>
           <ul className="space-y-4">
+            <li id="betterspace-rollout">
+              <details>
+                <summary className="cursor-pointer font-semibold">
+                  Rolling out Betterspace to two UK employers
+                </summary>
+                <div className="mt-2 space-y-2">
+                  <p>
+                    At Betterspace I led the rollout of our employee benefits
+                    platform for a UK consultancy and a law firm. My work
+                    covered Azure Active Directory single sign-on, full platform
+                    onboarding and monitoring after launch.
+                  </p>
+                  <p>
+                    At the consultancy, I also prepared reports and presented
+                    updates to directors. That meant staying involved after the
+                    integration went live and explaining how the rollout was
+                    progressing.
+                  </p>
+                </div>
+              </details>
+            </li>
             <li>
               <a className="font-semibold underline" href="https://gotobeat.com/tech/selling-tickets-to-agents/">
                 Why agent checkout produced zero orders
