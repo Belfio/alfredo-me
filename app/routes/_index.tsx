@@ -45,25 +45,23 @@ export default function Index() {
           </h2>
           <ul className="space-y-4">
             <li id="betterspace-rollout">
-              <details>
-                <summary className="cursor-pointer font-semibold">
-                  Rolling out Betterspace to two UK employers
-                </summary>
-                <div className="mt-2 space-y-2">
-                  <p>
-                    At Betterspace I led the rollout of our employee benefits
-                    platform for a UK consultancy and a law firm. My work
-                    covered Azure Active Directory single sign-on, full platform
-                    onboarding and monitoring after launch.
-                  </p>
-                  <p>
-                    At the consultancy, I also prepared reports and presented
-                    updates to directors. That meant staying involved after the
-                    integration went live and explaining how the rollout was
-                    progressing.
-                  </p>
-                </div>
-              </details>
+              <h3 className="font-semibold">
+                How Betterspace went from pilot to rollout at Linklaters
+              </h3>
+              <div className="mt-2 space-y-2">
+                <p>
+                  I led single sign-on, full platform onboarding and post-launch
+                  monitoring for two UK employers, including Linklaters.
+                </p>
+                <p>
+                  After the second pilot, 91% of 336 participating employees
+                  asked Linklaters to continue with Betterspace. The firm went
+                  on to roll out the app to UK staff.
+                </p>
+                <a className="underline" href="https://www.globallegalpost.com/news/linklaters-rolls-out-workplace-wellbeing-app-to-uk-staff-906885969">
+                  Read The Global Legal Post’s coverage
+                </a>
+              </div>
             </li>
             <li>
               <a className="font-semibold underline" href="https://gotobeat.com/tech/selling-tickets-to-agents/">
